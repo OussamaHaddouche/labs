@@ -15,7 +15,7 @@ This first lab is a tiny static site generator:
 
 ### Why this lab exists
 
-The goal is to understand the core SSG flow in the smallest possible setup:
+I wanted to see how static site generation works, step by step:
 
 1. Transform source code
 2. Load the built module
